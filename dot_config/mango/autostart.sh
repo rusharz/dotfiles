@@ -7,6 +7,6 @@ swaync &
 nm-applet &
 /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 &
 /usr/lib/xdg-desktop-portal-wlr &
-swaybg -m fill -i /home/blanc/Downloads/wp11291027-greek-aesthetic-pc-wallpapers.jpg &
+swaybg -m fill -i /home/blanc/Downloads/the-eminence-in-3840x2160-28570.jpg &
 EOF
 chmod +x ~/.config/mango/autostart.sh
